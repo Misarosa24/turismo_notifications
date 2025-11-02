@@ -12,7 +12,7 @@ import 'firebase_options.dart'; // Generado por flutterfire configure
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  // Inicializar Firebase
+  // Inicializar Firebase 
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
 
   // Configurar handler de mensajes en background

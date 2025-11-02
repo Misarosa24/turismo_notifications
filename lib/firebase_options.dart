@@ -17,29 +17,17 @@ import 'package:flutter/foundation.dart'
 class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
     if (kIsWeb) {
-      throw UnsupportedError(
-        'DefaultFirebaseOptions have not been configured for web - '
-        'you can reconfigure this by running the FlutterFire CLI again.',
-      );
+      return web;
     }
     switch (defaultTargetPlatform) {
       case TargetPlatform.android:
         return android;
       case TargetPlatform.iOS:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for ios - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return ios;
       case TargetPlatform.macOS:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for macos - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return macos;
       case TargetPlatform.windows:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for windows - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return windows;
       case TargetPlatform.linux:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for linux - '
@@ -53,10 +41,49 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyC6w6muN1a2XhdICfJiYbWLtMwNXBSf3os',
-    appId: '1:800034427593:android:b32cf0e05823cf1adbf318',
-    messagingSenderId: '800034427593',
-    projectId: 'push-notification-ea387',
-    storageBucket: 'push-notification-ea387.firebasestorage.app',
+    apiKey: 'AIzaSyBwFZBbEv0A3IBhofxEp0ra9-4jhD-J4VM',
+    appId: '1:289733096705:android:9587b12e96e3e438689700',
+    messagingSenderId: '289733096705',
+    projectId: 'push-notifications-con-fcm',
+    storageBucket: 'push-notifications-con-fcm.firebasestorage.app',
   );
+
+  static const FirebaseOptions web = FirebaseOptions(
+    apiKey: 'AIzaSyDSIP8klv-gvK6-W1keFSBopFSaH-VALU0',
+    appId: '1:289733096705:web:149d3d702a7a3d93689700',
+    messagingSenderId: '289733096705',
+    projectId: 'push-notifications-con-fcm',
+    authDomain: 'push-notifications-con-fcm.firebaseapp.com',
+    storageBucket: 'push-notifications-con-fcm.firebasestorage.app',
+    measurementId: 'G-P9FVLZ7MC5',
+  );
+
+  static const FirebaseOptions macos = FirebaseOptions(
+    apiKey: 'AIzaSyDOtMNeYqiDoGlpSYKM4MajKFfSme02nlk',
+    appId: '1:289733096705:ios:b23cd3c6a33c26fa689700',
+    messagingSenderId: '289733096705',
+    projectId: 'push-notifications-con-fcm',
+    storageBucket: 'push-notifications-con-fcm.firebasestorage.app',
+    iosBundleId: 'com.example.turismoNotifications',
+  );
+
+  static const FirebaseOptions ios = FirebaseOptions(
+    apiKey: 'AIzaSyDOtMNeYqiDoGlpSYKM4MajKFfSme02nlk',
+    appId: '1:289733096705:ios:b23cd3c6a33c26fa689700',
+    messagingSenderId: '289733096705',
+    projectId: 'push-notifications-con-fcm',
+    storageBucket: 'push-notifications-con-fcm.firebasestorage.app',
+    iosBundleId: 'com.example.turismoNotifications',
+  );
+
+  static const FirebaseOptions windows = FirebaseOptions(
+    apiKey: 'AIzaSyDSIP8klv-gvK6-W1keFSBopFSaH-VALU0',
+    appId: '1:289733096705:web:e5c94885f5017631689700',
+    messagingSenderId: '289733096705',
+    projectId: 'push-notifications-con-fcm',
+    authDomain: 'push-notifications-con-fcm.firebaseapp.com',
+    storageBucket: 'push-notifications-con-fcm.firebasestorage.app',
+    measurementId: 'G-W71XEV5TYQ',
+  );
+
 }

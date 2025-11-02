@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "800034427593",
-    "project_id": "push-notification-ea387",
-    "storage_bucket": "push-notification-ea387.firebasestorage.app"
+    "project_number": "289733096705",
+    "project_id": "push-notifications-con-fcm",
+    "storage_bucket": "push-notifications-con-fcm.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:800034427593:android:b32cf0e05823cf1adbf318",
+        "mobilesdk_app_id": "1:289733096705:android:9587b12e96e3e438689700",
         "android_client_info": {
           "package_name": "com.example.turismo_notifications"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyC6w6muN1a2XhdICfJiYbWLtMwNXBSf3os"
+          "current_key": "AIzaSyBwFZBbEv0A3IBhofxEp0ra9-4jhD-J4VM"
         }
       ],
       "services": {
